@@ -3,16 +3,23 @@
 <h2>About Me</h2>
 
 <p style="font-size:16px;">
-Sou formado em <strong>Análise e Desenvolvimento de Sistemas</strong> e apaixonado por tecnologia.  
-Atualmente estou focado em aprimorar minhas habilidades em <strong>Java, Spring Boot e AWS</strong>, além de expandir meus conhecimentos em <strong>Python, JavaScript, HTML, CSS</strong>.  
+  Sou formado em <strong>Análise e Desenvolvimento de Sistemas</strong> e atuo na <strong>Oside</strong>, com foco em <strong>Análise de Dados, Gestão Operacional e Automação de Processos</strong>.
 </p>
 
 <p style="font-size:16px;">
-Tenho grande interesse em <strong>Engenharia de Software</strong>, <strong>Cibersegurança</strong> e <strong>IA</strong>, áreas que considero fundamentais para o desenvolvimento de soluções robustas, seguras e escaláveis.  
+  Trabalho com análise, tratamento e cruzamento de bases de dados, acompanhamento de indicadores de produtividade e SLA, desenvolvimento de dashboards e elaboração de relatórios gerenciais.
 </p>
 
 <p style="font-size:16px;">
-Meu objetivo é evoluir constantemente como profissional, buscando aplicar boas práticas de programação e arquitetura de sistemas para entregar projetos de qualidade.  
+  Tenho experiência com <strong>Excel avançado, Power BI, Microsoft Power Automate e Office Scripts</strong>, desenvolvendo soluções que reduzem atividades manuais, padronizam processos e melhoram a eficiência operacional.
+</p>
+
+<p style="font-size:16px;">
+  Também desenvolvo interfaces web e relatórios interativos com <strong>HTML e CSS</strong>, além de utilizar <strong>Python e Oracle SQL</strong> nas minhas atividades.
+</p>
+
+<p style="font-size:16px;">
+  Tenho interesse em <strong>Business Intelligence, Engenharia de Dados e Automação</strong>. Busco aprimorar continuamente meus conhecimentos e desenvolver soluções que transformem dados em informações estratégicas para a tomada de decisão.
 </p>
 
 <h2>My Stacks</h2>

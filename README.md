@@ -3,7 +3,7 @@
 <h2>About Me</h2>
 
 <p style="font-size:16px;">
-  Sou formado em <strong>Análise e Desenvolvimento de Sistemas</strong> e atuo na <strong>Oside</strong>, com foco em <strong>Análise de Dados, Gestão Operacional e Automação de Processos</strong>.
+  Sou formado em <strong>Análise e Desenvolvimento de Sistemas</strong> e atuo com <strong>Análise de Dados, Gestão Operacional e Automação de Processos</strong>.
 </p>
 
 <p style="font-size:16px;">
